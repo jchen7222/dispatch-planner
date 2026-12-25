@@ -138,4 +138,4 @@ the README rather than from the source.
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE). The engine is public; the rate cards, real lane rules and customer data that make it a business are not, and live outside this repository by design (`config/` here carries synthetic values only).
+[PolyForm Noncommercial 1.0.0](LICENSE). Free to use, change and share for noncommercial purposes; commercial use needs separate permission from the author. The engine's source is public; the rate cards, real lane rules and customer data that make it a business are not, and live outside this repository by design (`config/` here carries synthetic values only).
